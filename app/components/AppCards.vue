@@ -14,7 +14,7 @@
         <nuxt-img 
           v-if="card.image"
           :src="card.image.path" 
-          alt="Card Cover" 
+          :alt="`Screenshot of ${card.title}`"
           class="w-full object-cover" 
           loading="lazy"
         />
@@ -26,6 +26,7 @@
           playsinline
           muted
           autoplay
+          loop
           aria-hidden="true"
         />
       </UPageCard>
@@ -42,7 +43,7 @@ const cards = ref([
     icon: 'i-lucide-swatch-book',
     to: 'https://open-stock.netlify.app/',
     target: '_blank',
-    class:'hover:bg-neutral-100',
+    class: 'hover:bg-elevated',
     image: {
       path: '/openstock.png', 
     },
@@ -54,7 +55,7 @@ const cards = ref([
     icon: 'i-lucide-swatch-book',
     to: 'https://rickandmortymvp.netlify.app/',
     target: '_blank',
-    class:'hover:bg-neutral-100',
+    class: 'hover:bg-elevated',
     video: {
       path: '/mvp-rick-and-morty.mp4'
     },
@@ -66,7 +67,7 @@ const cards = ref([
     icon: 'i-lucide-swatch-book',
     to: 'https://github.com/1Patricio/cards-marketplace',
     target: '_blank',
-    class:'hover:bg-neutral-100',
+    class: 'hover:bg-elevated',
     video: {
       path: '/cards-marketplace.mp4'
     },

@@ -17,7 +17,10 @@
     </template>
     <nuxt-img
       src="/me.jpg"
-      alt="Photo Profile"
+      alt="Anderson Patricio"
+      width="576"
+      height="720"
+      fetchpriority="high"
       class="rounded-lg shadow-2xl ring ring-default w-full max-w-xs md:max-w-sm lg:max-w-md"
     />
   </UPageHero>

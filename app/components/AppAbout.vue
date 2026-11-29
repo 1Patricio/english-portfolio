@@ -10,7 +10,7 @@
       :src="avatar"
       width="352"
       height="430"
-      alt="Illustration"
+      alt="Anderson Patricio"
       class="w-full max-w-sm md:max-w-sm lg:max-w-md rounded-lg"
       loading="lazy"
     />
@@ -28,7 +28,7 @@ const features = ref<PageFeatureProps[]>([
     icon: 'mdi:work-outline',
   },
   {
-    title: 'Systems Development Analysis',
+    title: 'Systems Analysis and Development',
     description:
       'Founder of the first Academic Association of the Systems Analysis and Development, and also the first academic association established at ULBRA Torres (RS, Brazil).',
     icon: 'mdi:university-outline',
@@ -36,7 +36,7 @@ const features = ref<PageFeatureProps[]>([
   {
     title: 'Certificates',
     description:
-      '• IT Systems Project - Bradesco\n• Vue.JS - Cursa\n• Java - Rockeseat ',
+      '• IT Systems Project - Bradesco\n• Vue.JS - Cursa\n• Java - Rocketseat',
     icon: 'mdi:certificate-outline',
   },
 ])
@@ -51,15 +51,14 @@ interface GithubUser {
 }
 
 const config = useRuntimeConfig()
+// The token only exists on the server (build/prerender); it is never sent to the browser.
+const githubToken = import.meta.server ? config.githubToken : ''
 
 const { data } = await useFetch<GithubUser>('https://api.github.com/users/1patricio', {
-  headers: config.public.githubToken ? {
-    'Authorization': `Bearer ${config.public.githubToken}`
-  } : {}
+  headers: githubToken ? { Authorization: `Bearer ${githubToken}` } : {}
 })
 
-
-const avatar = computed(() => data.value?.avatar_url || '')
+const avatar = computed(() => data.value?.avatar_url || '/me.jpg')
 const bio = computed(() => data.value?.bio || 'Software Developer')
 const githubUrl = computed(() => data.value?.html_url || 'https://www.github.com/1Patricio')
 

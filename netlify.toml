@@ -34,8 +34,6 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     # Headers SEO importantes
     X-DNS-Prefetch-Control = "on"
-    # Preconnect para recursos externos
-    Link = "</assets/fonts/Inter-normal-400.woff2>; rel=preload; as=font; type=font/woff2; crossorigin, </assets/fonts/Inter-normal-700.woff2>; rel=preload; as=font; type=font/woff2; crossorigin"
 
 # Headers para assets estáticos (cache longo)
 [[headers]]

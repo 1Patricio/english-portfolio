@@ -4,9 +4,9 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
   ssr: true,
   runtimeConfig: {
-    public: {
-      githubToken: process.env.NUXT_PUBLIC_GITHUB_TOKEN
-    }
+    // Server-only: set NUXT_GITHUB_TOKEN in the environment.
+    // Never put tokens under `public`, it is serialized into the HTML sent to every visitor.
+    githubToken: ''
   },
   modules: [
     '@nuxt/eslint',
@@ -28,7 +28,7 @@ export default defineNuxtConfig({
       meta: [
         {
           name: 'keywords',
-          content: 'nuxt portfolio, nuxt develper, nuxt ui example'
+          content: 'nuxt portfolio, nuxt developer, nuxt ui example'
         },
       ]
     }

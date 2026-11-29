@@ -15,7 +15,7 @@
         icon="ic:baseline-whatsapp"
         color="neutral"
         variant="ghost"
-        to="http://wa.me/48991509084"
+        to="https://wa.me/5548991509084"
         target="_blank"
         aria-label="Whatsapp"
       />
