@@ -4,8 +4,6 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
   ssr: true,
   runtimeConfig: {
-    // Server-only: set NUXT_GITHUB_TOKEN in the environment.
-    // Never put tokens under `public`, it is serialized into the HTML sent to every visitor.
     githubToken: ''
   },
   modules: [

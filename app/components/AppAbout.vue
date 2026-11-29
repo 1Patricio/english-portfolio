@@ -51,7 +51,6 @@ interface GithubUser {
 }
 
 const config = useRuntimeConfig()
-// The token only exists on the server (build/prerender); it is never sent to the browser.
 const githubToken = import.meta.server ? config.githubToken : ''
 
 const { data } = await useFetch<GithubUser>('https://api.github.com/users/1patricio', {
