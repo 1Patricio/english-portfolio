@@ -64,6 +64,13 @@ const githubUrl = computed(() => data.value?.html_url || 'https://www.github.com
 
 const links = ref<ButtonProps[]>([
   {
+    label: 'Email',
+    to: 'mailto:andersongpatricio@hotmail.com',
+    color: 'neutral',
+    variant: 'subtle',
+    trailingIcon: 'i-lucide-mail',
+  },
+  {
     label: 'LinkedIn',
     to: 'https://www.linkedin.com/in/andersongpatricio/',
     target: '_blank',

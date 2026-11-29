@@ -2,6 +2,7 @@
   <UPageHero
     title="Welcome!"
     orientation="horizontal"
+    :links="[{ label: 'Contact me', to: 'mailto:andersongpatricio@hotmail.com', icon: 'i-lucide-mail' }]"
     :ui="{
       container: 'lg:pb-16'
     }"

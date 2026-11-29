@@ -4,6 +4,13 @@
 
     <template #right>
       <UButton
+        icon="i-lucide-mail"
+        color="neutral"
+        variant="ghost"
+        to="mailto:andersongpatricio@hotmail.com"
+        aria-label="Email"
+      />
+      <UButton
         icon="i-simple-icons-discord"
         color="neutral"
         variant="ghost"
