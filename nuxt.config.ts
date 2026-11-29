@@ -52,12 +52,15 @@ export default defineNuxtConfig({
   },
   site:{
     url: 'https://andersongoularte.netlify.app/',
-    name: 'Portfolio Anderson Patricio',
-    description: 'Portfolio created with Vue, Nuxt, and Nuxt UI.',
+    name: 'Anderson Patricio',
+    description: 'Full Stack Developer specialized in Vue.js, Nuxt and Java/Spring Boot. See my projects and experience.',
     keywords: 'vue, vuejs, nuxt, nuxtui'
   },
   ogImage: {
-    enabled: true
+    enabled: true,
+    defaults: {
+      cacheMaxAgeSeconds: 0
+    }
   },
   nitro: {
     preset: 'netlify',

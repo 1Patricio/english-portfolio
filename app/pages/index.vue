@@ -10,3 +10,10 @@
     <AppFooter />
   </div>
 </template>
+
+<script setup lang="ts">
+useSeoMeta({
+  title: 'Anderson Patricio | Full Stack Developer',
+  titleTemplate: '%s'
+})
+</script>
