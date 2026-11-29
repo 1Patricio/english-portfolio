@@ -21,5 +21,18 @@
     "satori": "^0.26.0",
     "vue": "^3.5.29",
     "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@iconify-json/bxl": "^1.2.4",
+    "@iconify-json/devicon": "^1.2.85",
+    "@iconify-json/ic": "^1.2.4",
+    "@iconify-json/logos": "^1.2.21",
+    "@iconify-json/lucide": "^1.2.161",
+    "@iconify-json/material-icon-theme": "^1.2.77",
+    "@iconify-json/mdi": "^1.2.3",
+    "@iconify-json/simple-icons": "^1.2.104",
+    "@iconify-json/skill-icons": "^1.2.4",
+    "@iconify-json/uil": "^1.2.3",
+    "@iconify-json/vscode-icons": "^1.2.101"
   }
 }

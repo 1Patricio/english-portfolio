@@ -21,6 +21,7 @@
       width="576"
       height="720"
       fetchpriority="high"
+      format="webp"
       class="rounded-lg shadow-2xl ring ring-default w-full max-w-xs md:max-w-sm lg:max-w-md"
     />
   </UPageHero>

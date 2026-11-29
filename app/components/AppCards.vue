@@ -15,7 +15,10 @@
           v-if="card.image"
           :src="card.image.path" 
           :alt="`Screenshot of ${card.title}`"
-          class="w-full object-cover" 
+          width="336"
+          height="183"
+          format="webp"
+          class="w-full object-cover"
           loading="lazy"
         />
 

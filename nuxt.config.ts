@@ -14,6 +14,25 @@ export default defineNuxtConfig({
     '@nuxt/ui',
     '@nuxtjs/seo'
   ],
+  icon: {
+    clientBundle: {
+      scan: true,
+      icons: ['lucide:menu', 'lucide:x', 'lucide:sun', 'lucide:moon', 'lucide:arrow-up-right'],
+      sizeLimitKb: 256
+    },
+    serverBundle: 'remote'
+  },
+  schemaOrg: {
+    identity: {
+      type: 'Person',
+      name: 'Anderson Patricio',
+      image: '/me.jpg',
+      sameAs: [
+        'https://github.com/1Patricio',
+        'https://www.linkedin.com/in/andersongpatricio/'
+      ]
+    }
+  },
   image: {
     domains: ['avatars.githubusercontent.com'],
     provider: 'ipx',

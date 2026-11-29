@@ -13,6 +13,7 @@
       alt="Anderson Patricio"
       class="w-full max-w-sm md:max-w-sm lg:max-w-md rounded-lg"
       loading="lazy"
+      format="webp"
     />
   </UPageSection>
 </template>
