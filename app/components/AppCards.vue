@@ -53,7 +53,7 @@ const cards = ref([
     orientation: 'vertical' as const
   },
   {
-    title: 'MVP Rick and Morty!',
+    title: 'MVP Rick and Morty',
     description: 'Component-based architecture (SFCs), organized routing, reusable layout, and use of DaisyUI | Tailwind for visual consistency. I followed SEO best practices, accessibility, and asynchronous loading, focusing on clean code and performance',
     icon: 'i-lucide-swatch-book',
     to: 'https://rickandmortymvp.netlify.app/',
@@ -65,7 +65,7 @@ const cards = ref([
     orientation: 'vertical' as const
   },
   {
-    title: 'Cards Marketplace!',
+    title: 'Cards Marketplace',
     description: 'Developed a Vue.js Trading Card Marketplace. Built with TypeScript, Pinia, and Quasar Framework for a responsive UI. Features secure routing (auth guards) and optimized loading via Virtual Scroll.',
     icon: 'i-lucide-swatch-book',
     to: 'https://github.com/1Patricio/cards-marketplace',
