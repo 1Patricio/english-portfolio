@@ -13,7 +13,7 @@ export default defineNuxtConfig({
     '@nuxtjs/seo'
   ],
   i18n: {
-    baseUrl: 'https://andersongoularte.netlify.app',
+    baseUrl: 'https://andersonpatricio.com.br',
     defaultLocale: 'en',
     strategy: 'prefix_except_default',
     locales: [
@@ -64,7 +64,7 @@ export default defineNuxtConfig({
     }
   },
   site:{
-    url: 'https://andersongoularte.netlify.app/',
+    url: 'https://andersonpatricio.com.br/',
     name: 'Anderson Patricio',
     description: 'Full Stack Developer specialized in Vue.js, Nuxt and Java/Spring Boot. See my projects and experience.',
     keywords: 'vue, vuejs, nuxt, nuxtui'
