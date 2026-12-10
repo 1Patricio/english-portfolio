@@ -5,10 +5,10 @@
 </template>
 
 <script setup lang="ts">
-defineOgImageComponent('NuxtSeo', {
+defineOgImage('Portfolio', {
   title: 'Anderson Patricio',
   description: 'Full Stack Developer',
-  theme: '#111111', 
+  theme: '#111111',
   colorMode: 'dark'
 })
 </script>
