@@ -4,7 +4,8 @@
     <main>
       <AppHero id="home" />
       <AppCards id="projects" />
-      <AppStack id="skills"/>
+      <AppStack id="skills" />
+      <AppYoutube id="youtube" />
       <AppAbout id="about" />
     </main>
     <AppFooter />
@@ -12,8 +13,12 @@
 </template>
 
 <script setup lang="ts">
+const { t } = useI18n()
+
 useSeoMeta({
-  title: 'Anderson Patricio | Full Stack Developer',
-  titleTemplate: '%s'
+  title: () => t('seo.title'),
+  titleTemplate: '%s',
+  description: () => t('seo.description'),
+  ogDescription: () => t('seo.description')
 })
 </script>

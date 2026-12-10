@@ -1,0 +1,57 @@
+{
+  "seo": {
+    "title": "Anderson Patricio {'|'} Desenvolvedor Full Stack",
+    "description": "Desenvolvedor Full Stack especializado em Vue.js, Nuxt e Java/Spring Boot. Veja meus projetos e minha experiência.",
+    "role": "Desenvolvedor Full Stack"
+  },
+  "nav": {
+    "home": "Início",
+    "projects": "Projetos",
+    "skills": "Habilidades",
+    "youtube": "YouTube",
+    "about": "Sobre",
+    "language": "Idioma"
+  },
+  "hero": {
+    "title": "Seja bem-vindo!",
+    "contact": "Fale comigo",
+    "p1": "Me chamo Anderson, sou desenvolvedor de Software, com foco no desenvolvimento de aplicações web e sistemas voltados para organização, automação e eficiência de processos. Desde que comecei a programar, busco entender não apenas como escrever código, mas como criar soluções que realmente façam sentido para quem vai usar o sistema no dia a dia.",
+    "p2": "Tenho experiência principalmente com TypeScript, Vue.js, Quasar, Node.js, NestJS, Ts.ED, Mongoose e Flutter, atuando tanto no backend quanto no frontend. Já realizei projetos com integração entre sistemas, regras de negócio, manipulação de dados e construção de interfaces funcionais e objetivas. Gosto de desenvolver aplicações bem estruturadas, com código limpo, claro e fácil de manter.",
+    "p3": "Acredito muito no aprendizado contínuo e na prática. Sempre que possível, busco aprimorar minhas habilidades estudando novas tecnologias, testando abordagens diferentes e entendendo melhores práticas de desenvolvimento."
+  },
+  "projects": {
+    "title": "Meus projetos",
+    "description": "Conheça meus projetos pessoais",
+    "screenshotAlt": "Captura de tela do {title}",
+    "plugGo": "Aplicativo para reserva de pontos de recarga de veículos elétricos, feito em Flutter com Firebase Auth e injeção de dependência. O backend é uma API em Java com Spring Boot e PostgreSQL.",
+    "openStock": "Gestão de produtos e categorias construída com Vue 3, Vuetify e Vite, com autenticação JWT e API REST.",
+    "rickAndMorty": "Arquitetura componentizada (SFCs), roteamento organizado, layout reutilizável e uso de DaisyUI {'|'} Tailwind para consistência visual. Segui boas práticas de SEO, acessibilidade e carregamento assíncrono, com foco em código limpo e performance.",
+    "cardsMarketplace": "Marketplace de cartas colecionáveis desenvolvido em Vue.js com TypeScript, Pinia e Quasar Framework para uma interface responsiva. Conta com rotas protegidas (guardas de autenticação) e carregamento otimizado com Virtual Scroll."
+  },
+  "skills": {
+    "title": "Minhas habilidades"
+  },
+  "youtube": {
+    "title": "Canal no YouTube",
+    "description": "Aqui eu compartilho conteúdos sobre JavaScript para iniciantes, explicando de forma simples e direta tudo aquilo que eu gostaria de ter aprendido no começo. O objetivo do canal é ajudar quem está dando os primeiros passos na programação e quer entender os conceitos na prática.",
+    "watch": "Assistir no YouTube",
+    "imageAlt": "Canal de Anderson Patricio no YouTube"
+  },
+  "about": {
+    "title": "Sobre mim",
+    "bio": "Engenheiro de Software · Engenheiro de IA",
+    "photoAlt": "Anderson Patricio na formatura",
+    "experienceTitle": "Experiência profissional",
+    "experience": "Sou Desenvolvedor Full Stack com mais de 3 anos de experiência criando soluções escaláveis e de impacto. Minha especialização está em tecnologias front-end, principalmente Vue.js e React.js, em sistemas back-end com foco em Java e Spring Boot, e no desenvolvimento mobile com Flutter.",
+    "postgradTitle": "Pós-graduação em Software Architecture",
+    "postgrad": "Cursando a Pós-Tech em Software Architecture na FIAP, com previsão de conclusão em agosto de 2027.",
+    "academicTitle": "Análise e Desenvolvimento de Sistemas",
+    "academic": "Fundador da Atlética Buggers, a 1ª Associação Acadêmica do curso de Análise e Desenvolvimento de Sistemas e também a primeira associação acadêmica da ULBRA Torres (RS).",
+    "certificatesTitle": "Certificados",
+    "certificates": "• Vue.JS - Cursa\n• Java - Rocketseat\n• Projeto de Sistemas de TI - Bradesco\n• Design de Sistemas - LinkedIn Learning"
+  },
+  "footer": {
+    "discordCopy": "Copiar usuário do Discord {user}",
+    "discordCopied": "Usuário do Discord copiado"
+  }
+}

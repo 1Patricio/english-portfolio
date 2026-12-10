@@ -1,0 +1,57 @@
+{
+  "seo": {
+    "title": "Anderson Patricio {'|'} Sviluppatore Full Stack",
+    "description": "Sviluppatore Full Stack specializzato in Vue.js, Nuxt e Java/Spring Boot. Scopri i miei progetti e la mia esperienza.",
+    "role": "Sviluppatore Full Stack"
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Progetti",
+    "skills": "Competenze",
+    "youtube": "YouTube",
+    "about": "Chi sono",
+    "language": "Lingua"
+  },
+  "hero": {
+    "title": "Benvenuto!",
+    "contact": "Contattami",
+    "p1": "Mi chiamo Anderson e sono uno sviluppatore software, focalizzato sullo sviluppo di applicazioni web e sistemi orientati all'organizzazione, all'automazione e all'efficienza dei processi. Da quando ho iniziato a programmare, cerco di capire non solo come scrivere codice, ma come creare soluzioni che abbiano davvero senso per chi utilizzerà il sistema ogni giorno.",
+    "p2": "Ho esperienza principalmente con TypeScript, Vue.js, Quasar, Node.js, NestJS, Ts.ED, Mongoose e Flutter, lavorando sia sul backend che sul frontend. Ho realizzato progetti che includono integrazione tra sistemi, regole di business, manipolazione dei dati e la costruzione di interfacce funzionali e chiare. Mi piace sviluppare applicazioni ben strutturate, con codice pulito, chiaro e facile da mantenere.",
+    "p3": "Credo molto nell'apprendimento continuo e nella pratica. Quando possibile, cerco di migliorare le mie competenze studiando nuove tecnologie, sperimentando approcci diversi e approfondendo le buone pratiche di sviluppo."
+  },
+  "projects": {
+    "title": "I miei progetti",
+    "description": "Scopri i miei progetti personali",
+    "screenshotAlt": "Screenshot di {title}",
+    "plugGo": "App mobile per la prenotazione di stazioni di ricarica per veicoli elettrici, sviluppata in Flutter con Firebase Auth e dependency injection. Il backend è un'API Java con Spring Boot e PostgreSQL.",
+    "openStock": "Gestione di prodotti e categorie realizzata con Vue 3, Vuetify e Vite, con autenticazione JWT e API REST.",
+    "rickAndMorty": "Architettura a componenti (SFC), routing organizzato, layout riutilizzabile e uso di DaisyUI {'|'} Tailwind per la coerenza visiva. Ho seguito le buone pratiche di SEO, accessibilità e caricamento asincrono, con attenzione al codice pulito e alle prestazioni.",
+    "cardsMarketplace": "Marketplace di carte collezionabili sviluppato in Vue.js con TypeScript, Pinia e Quasar Framework per un'interfaccia responsive. Include rotte protette (auth guard) e caricamento ottimizzato tramite Virtual Scroll."
+  },
+  "skills": {
+    "title": "Le mie competenze"
+  },
+  "youtube": {
+    "title": "Canale YouTube",
+    "description": "Condivido contenuti su JavaScript per principianti, spiegando in modo semplice e diretto tutto ciò che avrei voluto imparare all'inizio. L'obiettivo è aiutare chi muove i primi passi nella programmazione a capire i concetti in pratica. I video sono in portoghese.",
+    "watch": "Guarda su YouTube",
+    "imageAlt": "Canale YouTube di Anderson Patricio"
+  },
+  "about": {
+    "title": "Chi sono",
+    "bio": "Ingegnere del Software · Ingegnere IA",
+    "photoAlt": "Anderson Patricio alla sua laurea",
+    "experienceTitle": "Esperienza professionale",
+    "experience": "Sono uno sviluppatore Full Stack con oltre 3 anni di esperienza nella creazione di soluzioni scalabili e di impatto. Sono specializzato in tecnologie front-end, in particolare Vue.js e React.js, in sistemi back-end con un forte focus su Java e Spring Boot, e nello sviluppo mobile con Flutter.",
+    "postgradTitle": "Post-laurea in Software Architecture",
+    "postgrad": "Sto frequentando il Pós-Tech in Software Architecture, un corso post-laurea presso la FIAP, con conclusione prevista ad agosto 2027.",
+    "academicTitle": "Analisi e Sviluppo di Sistemi",
+    "academic": "Fondatore dell'Atlética Buggers, la prima associazione accademica del corso di Analisi e Sviluppo di Sistemi e anche la prima associazione accademica fondata all'ULBRA Torres (RS, Brasile).",
+    "certificatesTitle": "Certificati",
+    "certificates": "• Vue.JS - Cursa\n• Java - Rocketseat\n• Progetto di Sistemi IT - Bradesco\n• Progettazione di Sistemi - LinkedIn Learning"
+  },
+  "footer": {
+    "discordCopy": "Copia il nome utente Discord {user}",
+    "discordCopied": "Nome utente Discord copiato"
+  }
+}

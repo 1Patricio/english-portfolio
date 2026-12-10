@@ -1,0 +1,57 @@
+{
+  "seo": {
+    "title": "Anderson Patricio {'|'} Full Stack Developer",
+    "description": "Full Stack Developer specialized in Vue.js, Nuxt and Java/Spring Boot. See my projects and experience.",
+    "role": "Full Stack Developer"
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "skills": "Skills",
+    "youtube": "YouTube",
+    "about": "About",
+    "language": "Language"
+  },
+  "hero": {
+    "title": "Welcome!",
+    "contact": "Contact me",
+    "p1": "My name is Anderson, I am a Software Developer, focused on developing web applications and systems aimed at organizing, automating, and improving process efficiency. Since I started programming, I have sought to understand not only how to write code, but how to create solutions that truly make sense for those who will use the system on a daily basis.",
+    "p2": "I have experience mainly with TypeScript, Vue.js, Quasar, Node.js, NestJS, Ts.ED, Mongoose, and Flutter, working on both the backend and frontend. I have completed projects involving system integration, business rules, data manipulation, and the construction of functional and objective interfaces. I enjoy developing well-structured applications with clean, clear, and easy-to-maintain code.",
+    "p3": "I strongly believe in continuous learning and hands-on practice. Whenever possible, I seek to improve my skills by studying new technologies, testing different approaches, and understanding development best practices."
+  },
+  "projects": {
+    "title": "My Projects",
+    "description": "Discover my personal projects",
+    "screenshotAlt": "Screenshot of {title}",
+    "plugGo": "Mobile app for booking electric vehicle charging stations, built with Flutter and Firebase Auth using dependency injection. The backend is a Java API with Spring Boot and PostgreSQL.",
+    "openStock": "Product and category management built with Vue 3, Vuetify, and Vite, using JWT authentication and a REST API.",
+    "rickAndMorty": "Component-based architecture (SFCs), organized routing, reusable layout, and use of DaisyUI {'|'} Tailwind for visual consistency. I followed SEO best practices, accessibility, and asynchronous loading, focusing on clean code and performance.",
+    "cardsMarketplace": "Developed a Vue.js Trading Card Marketplace. Built with TypeScript, Pinia, and Quasar Framework for a responsive UI. Features secure routing (auth guards) and optimized loading via Virtual Scroll."
+  },
+  "skills": {
+    "title": "My Skills"
+  },
+  "youtube": {
+    "title": "YouTube Channel",
+    "description": "I share JavaScript content for beginners, explaining in a simple and direct way everything I wish I had learned when I started. The goal is to help those taking their first steps in programming understand the concepts in practice. Videos are in Portuguese.",
+    "watch": "Watch on YouTube",
+    "imageAlt": "Anderson Patricio's YouTube channel"
+  },
+  "about": {
+    "title": "About Me",
+    "bio": "Software Engineer · AI Engineer",
+    "photoAlt": "Anderson Patricio at his graduation",
+    "experienceTitle": "Professional Experience",
+    "experience": "I am a Full Stack Developer with over 3 years of experience building scalable and impactful solutions. My specialization lies in front-end technologies, particularly Vue.js and React.js, back-end systems with a strong focus on Java and Spring Boot, and mobile development with Flutter.",
+    "postgradTitle": "Postgraduate in Software Architecture",
+    "postgrad": "Currently pursuing the Pós-Tech in Software Architecture, a postgraduate program at FIAP, with expected completion in August 2027.",
+    "academicTitle": "Systems Analysis and Development",
+    "academic": "Founder of Atlética Buggers, the first Academic Association of the Systems Analysis and Development course and also the first academic association established at ULBRA Torres (RS, Brazil).",
+    "certificatesTitle": "Certificates",
+    "certificates": "• Vue.JS - Cursa\n• Java - Rocketseat\n• IT Systems Project - Bradesco\n• System Design - LinkedIn Learning"
+  },
+  "footer": {
+    "discordCopy": "Copy Discord username {user}",
+    "discordCopied": "Discord username copied"
+  }
+}

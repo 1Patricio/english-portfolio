@@ -1,16 +1,17 @@
 <template>
   <UPageSection
-    title="About Me"
-    :description="bio"
+    :title="t('about.title')"
+    :description="t('about.bio')"
     orientation="horizontal"
     :features="features"
     :links="links"
   >
     <NuxtImg
-      :src="avatar"
-      width="352"
-      height="430"
-      alt="Anderson Patricio"
+      src="/graduation.jpg"
+      width="448"
+      height="547"
+      quality="90"
+      :alt="t('about.photoAlt')"
       class="w-full max-w-sm md:max-w-sm lg:max-w-md rounded-lg"
       loading="lazy"
       format="webp"
@@ -21,48 +22,32 @@
 <script setup lang="ts">
 import type { PageFeatureProps, ButtonProps } from '@nuxt/ui'
 
-const features = ref<PageFeatureProps[]>([
+const { t } = useI18n()
+
+const features = computed<PageFeatureProps[]>(() => [
   {
-    title: 'Professional Experience',
-    description:
-      'I am a Full Stack Developer with over 3 years of experience building scalable and impactful solutions. My specialization lies in front-end technologies, particularly Vue.js and React.js, back-end systems with a strong focus on Java and Spring Boot, and mobile development with Flutter.',
+    title: t('about.experienceTitle'),
+    description: t('about.experience'),
     icon: 'mdi:work-outline',
   },
   {
-    title: 'Systems Analysis and Development',
-    description:
-      'Founder of the first Academic Association of the Systems Analysis and Development, and also the first academic association established at ULBRA Torres (RS, Brazil).',
+    title: t('about.postgradTitle'),
+    description: t('about.postgrad'),
+    icon: 'mdi:school-outline',
+  },
+  {
+    title: t('about.academicTitle'),
+    description: t('about.academic'),
     icon: 'mdi:university-outline',
   },
   {
-    title: 'Certificates',
-    description:
-      '• IT Systems Project - Bradesco\n• Vue.JS - Cursa\n• Java - Rocketseat',
+    title: t('about.certificatesTitle'),
+    description: t('about.certificates'),
     icon: 'mdi:certificate-outline',
   },
 ])
 
-interface GithubUser {
-  bio: string | null
-  avatar_url: string | null
-  login: string
-  name: string
-  html_url: string
-  [key: string]: unknown
-}
-
-const config = useRuntimeConfig()
-const githubToken = import.meta.server ? config.githubToken : ''
-
-const { data } = await useFetch<GithubUser>('https://api.github.com/users/1patricio', {
-  headers: githubToken ? { Authorization: `Bearer ${githubToken}` } : {}
-})
-
-const avatar = computed(() => data.value?.avatar_url || '/me.jpg')
-const bio = computed(() => data.value?.bio || 'Software Developer')
-const githubUrl = computed(() => data.value?.html_url || 'https://www.github.com/1Patricio')
-
-const links = ref<ButtonProps[]>([
+const links: ButtonProps[] = [
   {
     label: 'Email',
     to: 'mailto:andersongpatricio@hotmail.com',
@@ -80,13 +65,13 @@ const links = ref<ButtonProps[]>([
   },
   {
     label: 'Github',
-    to: githubUrl.value,
+    to: 'https://github.com/1Patricio',
     target: '_blank',
     color: 'neutral',
     variant: 'subtle',
     trailingIcon: 'uil:github',
   },
-])
+]
 </script>
 
 <style scoped>

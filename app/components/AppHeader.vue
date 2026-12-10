@@ -1,5 +1,5 @@
 <template>
-  <UHeader >
+  <UHeader>
     <template #title>
       Anderson Patricio
     </template>
@@ -7,41 +7,41 @@
     <UNavigationMenu :items="items" />
 
     <template #right>
-      <UButton
-        to="https://andersonpatricio.netlify.app/#/"
-        target="_blank"
-        variant="outline"
-        size="sm"
-        label="Português"
-        icon="mdi:translate"
-      />
+      <LanguageSelect class="hidden sm:inline-flex w-36" />
       <UColorModeButton />
     </template>
 
-     <template #body>
+    <template #body>
       <UNavigationMenu :items="items" orientation="vertical" class="-mx-2.5" />
+      <LanguageSelect class="sm:hidden w-full mt-4" />
     </template>
   </UHeader>
 </template>
 
 <script setup lang="ts">
-import type { NavigationMenuItem } from '@nuxt/ui';
+import type { NavigationMenuItem } from '@nuxt/ui'
+
+const { t } = useI18n()
 
 const items = computed<NavigationMenuItem[]>(() => [
   {
-    label: 'Home',
+    label: t('nav.home'),
     to: '#home',
   },
   {
-    label: 'Projects',
+    label: t('nav.projects'),
     to: '#projects',
   },
   {
-    label: 'Skills',
+    label: t('nav.skills'),
     to: '#skills',
   },
   {
-    label: 'About',
+    label: t('nav.youtube'),
+    to: '#youtube',
+  },
+  {
+    label: t('nav.about'),
     to: '#about',
   },
   {

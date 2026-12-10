@@ -1,7 +1,7 @@
 <template>
   <UContainer class="pb-20">
     <UPageCTA
-      title="My Skills"
+      :title="t('skills.title')"
       variant="naked"
       :ui="{
         container: 'pb-4!'
@@ -22,6 +22,8 @@
         'skill-icons:javascript',
         'skill-icons:typescript',
         'logos:nodejs-icon',
+        'logos:nestjs',
+        'simple-icons:mongoose',
         'bxl:spring-boot',
         'devicon:java',
         'skill-icons:docker',
@@ -29,3 +31,7 @@
     />
   </UContainer>
 </template>
+
+<script setup lang="ts">
+const { t } = useI18n()
+</script>

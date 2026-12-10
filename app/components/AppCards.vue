@@ -1,23 +1,24 @@
 <template>
   <UContainer>
-    <UPageCTA 
-      title="My Projects"
-      description="Discover my personal projects"
+    <UPageCTA
+      :title="t('projects.title')"
+      :description="t('projects.description')"
       variant="naked"
     />
     <UPageGrid>
       <UPageCard
-        v-for="(card, index) in cards"
-        :key="index"
+        v-for="card in cards"
+        :key="card.title"
         v-bind="card"
       >
-        <nuxt-img 
+        <nuxt-img
           v-if="card.image"
-          :src="card.image.path" 
-          :alt="`Screenshot of ${card.title}`"
+          :src="card.image.path"
+          :alt="t('projects.screenshotAlt', { title: card.title })"
           width="336"
           height="183"
           format="webp"
+          :modifiers="card.image.position ? { position: card.image.position } : undefined"
           class="w-full object-cover"
           loading="lazy"
         />
@@ -38,23 +39,37 @@
 </template>
 
 <script setup lang="ts">
+const { t } = useI18n()
 
-const cards = ref([
+const cards = computed(() => [
+  {
+    title: 'Plug Go',
+    description: t('projects.plugGo'),
+    icon: 'i-lucide-swatch-book',
+    to: 'https://www.linkedin.com/feed/update/urn:li:activity:7404319833536049152/',
+    target: '_blank',
+    class: 'hover:bg-elevated',
+    image: {
+      path: '/pluggo.webp',
+      position: 'top'
+    },
+    orientation: 'vertical' as const
+  },
   {
     title: 'Open Stock',
-    description: 'Product and category management built with Vue 3, Vuetify, and Vite, using JWT authentication and a REST API.',
+    description: t('projects.openStock'),
     icon: 'i-lucide-swatch-book',
     to: 'https://open-stock.netlify.app/',
     target: '_blank',
     class: 'hover:bg-elevated',
     image: {
-      path: '/openstock.png', 
+      path: '/openstock.png',
     },
     orientation: 'vertical' as const
   },
   {
     title: 'MVP Rick and Morty',
-    description: 'Component-based architecture (SFCs), organized routing, reusable layout, and use of DaisyUI | Tailwind for visual consistency. I followed SEO best practices, accessibility, and asynchronous loading, focusing on clean code and performance',
+    description: t('projects.rickAndMorty'),
     icon: 'i-lucide-swatch-book',
     to: 'https://rickandmortymvp.netlify.app/',
     target: '_blank',
@@ -66,7 +81,7 @@ const cards = ref([
   },
   {
     title: 'Cards Marketplace',
-    description: 'Developed a Vue.js Trading Card Marketplace. Built with TypeScript, Pinia, and Quasar Framework for a responsive UI. Features secure routing (auth guards) and optimized loading via Virtual Scroll.',
+    description: t('projects.cardsMarketplace'),
     icon: 'i-lucide-swatch-book',
     to: 'https://github.com/1Patricio/cards-marketplace',
     target: '_blank',

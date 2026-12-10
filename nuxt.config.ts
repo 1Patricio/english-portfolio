@@ -3,21 +3,35 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   css: ['~/assets/css/main.css'],
   ssr: true,
-  runtimeConfig: {
-    githubToken: ''
-  },
   modules: [
     '@nuxt/eslint',
     '@nuxt/hints',
     '@nuxt/image',
     '@nuxt/scripts',
     '@nuxt/ui',
+    '@nuxtjs/i18n',
     '@nuxtjs/seo'
   ],
+  i18n: {
+    baseUrl: 'https://andersongoularte.netlify.app',
+    defaultLocale: 'en',
+    strategy: 'prefix_except_default',
+    locales: [
+      { code: 'en', language: 'en-US', name: 'English', file: 'en.json' },
+      { code: 'pt', language: 'pt-BR', name: 'Português', file: 'pt.json' },
+      { code: 'it', language: 'it-IT', name: 'Italiano', file: 'it.json' }
+    ],
+    detectBrowserLanguage: {
+      useCookie: true,
+      cookieKey: 'i18n_redirected',
+      redirectOn: 'root',
+      fallbackLocale: 'en'
+    }
+  },
   icon: {
     clientBundle: {
       scan: true,
-      icons: ['lucide:menu', 'lucide:x', 'lucide:sun', 'lucide:moon', 'lucide:arrow-up-right'],
+      icons: ['lucide:menu', 'lucide:x', 'lucide:sun', 'lucide:moon', 'lucide:arrow-up-right', 'lucide:chevron-down', 'lucide:check', 'lucide:search'],
       sizeLimitKb: 256
     },
     serverBundle: 'remote'
@@ -34,7 +48,6 @@ export default defineNuxtConfig({
     }
   },
   image: {
-    domains: ['avatars.githubusercontent.com'],
     provider: 'ipx',
     ipx: {
       maxAge: 60 * 60 * 24 * 7
@@ -66,7 +79,7 @@ export default defineNuxtConfig({
   nitro: {
     preset: 'netlify',
     prerender: {
-      routes: ['/']
+      routes: ['/', '/pt', '/it']
     }
   }
 })

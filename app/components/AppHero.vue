@@ -1,19 +1,23 @@
 <template>
   <UPageHero
-    title="Welcome!"
+    :title="t('hero.title')"
     orientation="horizontal"
-    :links="[{ label: 'Contact me', to: 'mailto:andersongpatricio@hotmail.com', icon: 'i-lucide-mail' }]"
+    :links="[{ label: t('hero.contact'), to: 'https://wa.me/5548991509084', target: '_blank', icon: 'ic:baseline-whatsapp' }]"
     :ui="{
       container: 'lg:pb-16'
     }"
   >
-      <template #description>
+    <template #description>
       <p>
-        My name is Anderson, I am a Software Developer, focused on developing web applications and systems aimed at organizing, automating, and improving process efficiency. Since I started programming, I have sought to understand not only how to write code, but how to create solutions that truly make sense for those who will use the system on a daily basis.
+        {{ t('hero.p1') }}
       </p>
 
       <p class="mt-3">
-        I have experience mainly with JavaScript, Flutter, Node.js, and Vue.js, working on both the backend and frontend. I have completed projects involving system integration, business rules, data manipulation, and the construction of functional and objective interfaces. I enjoy developing well-structured applications with clean, clear, and easy-to-maintain code.
+        {{ t('hero.p2') }}
+      </p>
+
+      <p class="mt-3">
+        {{ t('hero.p3') }}
       </p>
     </template>
     <nuxt-img
@@ -27,3 +31,7 @@
     />
   </UPageHero>
 </template>
+
+<script setup lang="ts">
+const { t } = useI18n()
+</script>
